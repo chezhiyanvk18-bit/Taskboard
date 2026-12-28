@@ -1,6 +1,1 @@
-/** @type {import('next').NextConfig} */
-const nextConfig = {
-  /* config options here */
-};
-
-export default nextConfig;
+export default { output: "export", basePath: process.env.BASE_PATH || "", trailingSlash: true };
